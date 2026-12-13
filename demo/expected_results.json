@@ -1,0 +1,147 @@
+{
+  "dataset": "Synthetic demonstration",
+  "graph": {
+    "validation_passed": true,
+    "query_backend": "sparql",
+    "demo_min_cooccurrence_count": 1,
+    "demo_ppmi_threshold": 0.0
+  },
+  "task_a": {
+    "question": "Can you suggest something to eat? To manage my hypertension, I need a meal with energy <= 448 kcal, protein 22.85714286-62.85714286 g, fat <= 9.3 g, carbs 13.75-55 g, fiber >= 2.75 g, sodium <= 277.5 mg per serving. I prefer chicken breast and must avoid peanut.",
+    "candidate_ids": [
+      101,
+      102,
+      103,
+      104
+    ],
+    "bounds_per_serving": {
+      "energy_kcal": [
+        null,
+        448.0
+      ],
+      "protein_g": [
+        22.85714286,
+        62.85714286
+      ],
+      "fat_g": [
+        null,
+        9.3
+      ],
+      "carbohydrate_g": [
+        13.75,
+        55.0
+      ],
+      "fiber_g": [
+        2.75,
+        null
+      ],
+      "sodium_mg": [
+        null,
+        277.5
+      ]
+    },
+    "ranked_recipes": [
+      {
+        "rank": 1,
+        "recipe_id": 101,
+        "name": "Chicken Quinoa Bowl",
+        "ingredients": [
+          "chicken breast",
+          "quinoa",
+          "spinach"
+        ],
+        "nutrition": {
+          "energy_kcal": 318.9,
+          "protein_g": 38.6,
+          "fat_g": 6.1,
+          "carbohydrate_g": 26.9,
+          "fiber_g": 5.2,
+          "sodium_mg": 156.8
+        }
+      },
+      {
+        "rank": 2,
+        "recipe_id": 102,
+        "name": "Chicken Quinoa Meal Prep",
+        "ingredients": [
+          "chicken breast",
+          "quinoa",
+          "spinach"
+        ],
+        "nutrition": {
+          "energy_kcal": 431.0,
+          "protein_g": 57.8,
+          "fat_g": 8.4,
+          "carbohydrate_g": 29.2,
+          "fiber_g": 5.6,
+          "sodium_mg": 205.8
+        }
+      },
+      {
+        "rank": 3,
+        "recipe_id": 104,
+        "name": "Chicken and Spinach Quinoa Plate",
+        "ingredients": [
+          "chicken breast",
+          "quinoa",
+          "spinach"
+        ],
+        "nutrition": {
+          "energy_kcal": 290.2,
+          "protein_g": 35.3,
+          "fat_g": 5.5,
+          "carbohydrate_g": 24.7,
+          "fiber_g": 5.1,
+          "sodium_mg": 156.4
+        }
+      }
+    ],
+    "all_ranked_recipes_meet_bounds": true
+  },
+  "task_b": {
+    "question": "I need a custom recipe for my hypertension. It must strictly hit energy 320 kcal, protein 40 g, fat 6.2 g, carbs 27.5 g, fiber 5.5 g, sodium 166.5 mg per serving (within 5% for each target). I'd love it to feature chicken breast, but definitely no peanut.",
+    "targets_per_serving": {
+      "energy_kcal": 320.0,
+      "protein_g": 40.0,
+      "fat_g": 6.2,
+      "carbohydrate_g": 27.5,
+      "fiber_g": 5.5,
+      "sodium_mg": 166.5
+    },
+    "recipe": {
+      "recipe": "Chicken Breast and Quinoa Salad",
+      "servings": 1,
+      "ingredients": [
+        {
+          "name": "chicken breast",
+          "amount_g": 104
+        },
+        {
+          "name": "quinoa",
+          "amount_g": 112
+        },
+        {
+          "name": "spinach",
+          "amount_g": 104
+        }
+      ],
+      "nutrition": {
+        "energy_kcal": 329.9,
+        "protein_g": 40.2,
+        "fat_g": 6.3,
+        "carbohydrate_g": 27.6,
+        "fiber_g": 5.4,
+        "sodium_mg": 167.0
+      }
+    },
+    "relative_errors_pct": {
+      "energy_kcal": 3.1,
+      "protein_g": 0.46,
+      "fat_g": 1.4194,
+      "carbohydrate_g": 0.3636,
+      "fiber_g": 1.3818,
+      "sodium_mg": 0.2763
+    },
+    "all_six_targets_within_5_pct": true
+  }
+}

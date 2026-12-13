@@ -1,0 +1,37 @@
+{
+  "profile": {
+    "user_id": 5,
+    "age": 35,
+    "gender": "female",
+    "health_status": "hypertension",
+    "likes": ["chicken breast"],
+    "dislikes": ["peanuts"],
+    "daily_targets": {
+      "energy_kcal": 1280,
+      "protein_g": 114.28571428571429,
+      "fat_g": 20.666666666666668,
+      "carbohydrate_g": 137.5,
+      "fiber_g": 18.333333333333332,
+      "sodium_mg": 555
+    }
+  },
+  "density_columns": [
+    "energy_kcal", "protein_g", "fat_g", "carbohydrate_g", "fiber_g", "sodium_mg",
+    "iron_mg", "vitamin_c_mg"
+  ],
+  "ingredient_densities_per_100g": {
+    "chicken breast": [165, 31, 3.6, 0, 0, 74, 1, 0],
+    "quinoa": [120, 4.4, 1.9, 21.3, 2.8, 7, 1.5, 0],
+    "spinach": [23, 2.9, 0.4, 3.6, 2.2, 79, 3.5, 10],
+    "peanuts": [567, 25.8, 49.2, 16.1, 8.5, 18, 4.5, 0],
+    "red bell pepper": [31, 1, 0.3, 6, 2.1, 4, 0.5, 80]
+  },
+  "recipes": [
+    {"id": 101, "name": "Chicken Quinoa Bowl", "servings": 1, "grams": {"chicken breast": 100, "quinoa": 110, "spinach": 95}},
+    {"id": 102, "name": "Chicken Quinoa Meal Prep", "servings": 2, "grams": {"chicken breast": 320, "quinoa": 240, "spinach": 200}},
+    {"id": 103, "name": "Large Chicken Quinoa Bowl", "servings": 1, "grams": {"chicken breast": 190, "quinoa": 170, "spinach": 90}},
+    {"id": 104, "name": "Chicken and Spinach Quinoa Plate", "servings": 1, "grams": {"chicken breast": 90, "quinoa": 98, "spinach": 105}},
+    {"id": 105, "name": "Peanut Chicken Quinoa Bowl", "servings": 1, "grams": {"chicken breast": 90, "quinoa": 100, "spinach": 100, "peanuts": 5}},
+    {"id": 106, "name": "Roasted Red Bell Pepper", "servings": 1, "grams": {"red bell pepper": 200}}
+  ]
+}

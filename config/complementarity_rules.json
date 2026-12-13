@@ -1,0 +1,20 @@
+{
+  "rule_set_version": "0.2.0",
+  "source": "Nutrient absorption rules",
+  "rules": [
+    {
+      "rule_id": "comp:vitamin_c_to_iron",
+      "source_tag": "high_vitamin_c",
+      "target_tag": "high_iron",
+      "score": 1.0,
+      "mechanism": "Vitamin C supports non-heme iron absorption."
+    },
+    {
+      "rule_id": "comp:vitamin_d_to_calcium",
+      "source_tag": "high_vitamin_d",
+      "target_tag": "high_calcium",
+      "score": 0.9,
+      "mechanism": "Vitamin D supports calcium absorption."
+    }
+  ]
+}

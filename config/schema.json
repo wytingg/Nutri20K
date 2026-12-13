@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.2.0",
+  "entity_types": [
+    "User",
+    "Recipe",
+    "Ingredient",
+    "Nutrient",
+    "NutrientTag"
+  ],
+  "relation_types": {
+    "hasIngredient": ["Recipe", "Ingredient"],
+    "hasNutrient": ["Recipe", "Nutrient"],
+    "hasNutrientTarget": ["User", "Nutrient"],
+    "hasPreference": ["User", "Ingredient"],
+    "cooccursWith": ["Ingredient", "Ingredient"],
+    "complements": ["Ingredient", "Ingredient"],
+    "hasNutriTag": ["Ingredient", "NutrientTag"]
+  },
+  "core_nutrients": [
+    {"id": "energy", "unit": "kcal"},
+    {"id": "protein", "unit": "g"},
+    {"id": "fat", "unit": "g"},
+    {"id": "carbohydrate", "unit": "g"},
+    {"id": "fiber", "unit": "g"},
+    {"id": "sodium", "unit": "mg"}
+  ],
+  "required_fact_provenance": [
+    "source_id",
+    "source_record_id",
+    "source_field",
+    "basis",
+    "calculation_method",
+    "pipeline_version"
+  ]
+}

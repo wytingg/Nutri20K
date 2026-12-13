@@ -1,0 +1,55 @@
+{
+  "registry_version": "0.2.0",
+  "sources": [
+    {
+      "id": "foodcom_complete_local_2025",
+      "access": "external",
+      "required": true,
+      "local_path": "data/external/foodcom",
+      "env_var": "NCKG_FOODCOM_DIR",
+      "files": {"recipes": "recipes.parquet", "reviews": "reviews.parquet"}
+    },
+    {
+      "id": "usda_foundation_2025_04",
+      "access": "external",
+      "required": true,
+      "local_path": "data/external/usda_foundation",
+      "env_var": "NCKG_USDA_FOUNDATION_DIR",
+      "files": {
+        "release_ids": "foundation_food.csv",
+        "food": "food.csv",
+        "nutrient": "nutrient.csv",
+        "food_nutrient": "food_nutrient.csv",
+        "food_portion": "food_portion.csv"
+      }
+    },
+    {
+      "id": "usda_sr_legacy_2018_04",
+      "access": "external",
+      "required": true,
+      "local_path": "data/external/usda_sr_legacy",
+      "env_var": "NCKG_USDA_SR_DIR",
+      "files": {
+        "release_ids": "sr_legacy_food.csv",
+        "food": "food.csv",
+        "nutrient": "nutrient.csv",
+        "food_nutrient": "food_nutrient.csv",
+        "food_portion": "food_portion.csv"
+      }
+    },
+    {
+      "id": "rni_internal_workbook",
+      "access": "external",
+      "required": true,
+      "local_path": "data/external/rni_rules.xlsx",
+      "env_var": "NCKG_RNI_WORKBOOK"
+    },
+    {
+      "id": "legacy_user_profiles",
+      "access": "external",
+      "required": true,
+      "local_path": "data/external/user_profiles.jsonl",
+      "env_var": "NCKG_USER_PROFILES"
+    }
+  ]
+}
